@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Queue | Digital Queue System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+        <div class="logo">
+            <svg viewBox="0 0 40 40" fill="none">
+                <rect x="5" y="7" width="30" height="26"
+                      rx="6" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M13 15H27M13 21H23M13 27H20"
+                      stroke="currentColor" stroke-width="2.5"
+                      stroke-linecap="round"/>
+                <circle cx="29" cy="27" r="2" fill="currentColor"/>
+            </svg>
+        </div>
+        <div>
+            <h1>QueueEase</h1>
+            <span>SMART QUEUE MANAGEMENT</span>
+        </div>
+    </div>
+
+    <nav>
+        <a href="index.html" class="active">Customer</a>
+        <a href="admin.html">Admin Panel ↗</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="eyebrow">✦ SMARTER WAY TO WAIT</span>
+
+            <h2>Skip the line.<br>
+                <span>Save your time.</span>
+            </h2>
+
+            <p>
+                Get your digital token, track your queue position
+                and enjoy a hassle-free service experience.
+            </p>
+
+            <div class="hero-points">
+                <span>✓ No physical waiting</span>
+                <span>✓ Real-time tracking</span>
+            </div>
+        </div>
+
+        <!-- QUEUE ILLUSTRATION -->
+        <div class="queue-art">
+            <div class="art-heading">YOUR QUEUE, SIMPLIFIED</div>
+
+            <div class="queue-person">
+                <div class="person-circle">01</div>
+                <div class="person-line"></div>
+                <span>Waiting</span>
+            </div>
+
+            <div class="queue-person highlighted">
+                <div class="person-circle">02</div>
+                <div class="person-line"></div>
+                <span>Your turn</span>
+            </div>
+
+            <div class="queue-person">
+                <div class="person-circle">03</div>
+                <div class="person-line"></div>
+                <span>Next</span>
+            </div>
+
+            <div class="queue-desk">
+                <span>▣</span> SERVICE COUNTER
+            </div>
+        </div>
+    </section>
+
+    <!-- GENERATE TOKEN -->
+    <section class="card">
+
+        <div class="section-heading">
+            <div class="section-icon">🎟</div>
+            <div>
+                <h2>Get Your Digital Token</h2>
+                <p>Join the queue without standing in a physical line.</p>
+            </div>
+        </div>
+
+        <label for="name">Your name</label>
+        <input id="name"
+               placeholder="Enter your full name">
+
+        <label for="service">Select service</label>
+        <select id="service"></select>
+
+        <button onclick="createToken()">
+            Generate My Token →
+        </button>
+
+        <p id="message"></p>
+
+        <section id="ticket" class="ticket hidden"></section>
+
+    </section>
+
+    <!-- TRACK TOKEN -->
+    <section class="card tracking-card">
+
+        <div class="section-heading">
+            <div class="section-icon">⌕</div>
+            <div>
+                <h2>Track Your Token</h2>
+                <p>Stay updated about your position in the queue.</p>
+            </div>
+        </div>
+
+        <label for="trackId">Token ID</label>
+        <input id="trackId"
+               type="number"
+               placeholder="Enter the ID shown on your ticket">
+
+        <button class="secondary" onclick="trackToken()">
+            Check My Status →
+        </button>
+
+        <section id="tracking"></section>
+
+    </section>
+
+    <div class="bottom-note">
+        <span>●</span> Simple. Smart. Stress-free.
+        <span> | Powered by QueueEase</span>
+    </div>
+
+</main>
+
+<footer>
+    © 2026 QueueEase · Smart Queue Management System
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,7 @@
+target/
+*.class
+.vscode/
+.idea/
+*.log
+.env
+src/main/resources/application.properties

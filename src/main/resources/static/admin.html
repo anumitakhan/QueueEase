@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Queue | Admin</title><link rel="stylesheet" href="style.css"></head>
+<body><header><h1>Admin Dashboard</h1><nav><a href="index.html">Customer</a><a href="admin.html">Admin</a></nav></header>
+<main class="card"><h2>Queue Control</h2><label>Choose service</label><select id="service"></select>
+<div class="actions"><button onclick="loadQueue()">Refresh Queue</button><button onclick="callNext()">Call Next Customer</button></div>
+<div id="nowServing" class="ticket"></div><h3>Waiting Customers</h3><div id="queue"></div></main>
+<main class="card"><h2>Daily Overview</h2><div id="summary" class="stats"></div></main>
+<script src="admin.js"></script></body></html>
